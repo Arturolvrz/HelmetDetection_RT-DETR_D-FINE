@@ -1,0 +1,34 @@
+# ---------------------------------------------------------------------------
+# NOTE: torch and torchvision are deliberately NOT listed here.
+#
+# On Windows, `pip install torch` from PyPI gives you a CPU-ONLY build. If torch
+# were listed in this file, installing these requirements would silently give you
+# a CPU-only PyTorch (or downgrade a CUDA one), and training would fall back to
+# the CPU no matter what the configs say. So install PyTorch yourself, FIRST:
+#
+#   NVIDIA GPU  ->  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#   CPU only    ->  pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#
+# Pick the cuXXX that matches your driver at https://pytorch.org/get-started/locally/
+# Then verify, and only then install this file:
+#
+#   python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+#   pip install -r requirements.txt
+#   python scripts/check_gpu.py
+# ---------------------------------------------------------------------------
+
+transformers>=5.0        # tested with 5.17; D-FINE (model study) needs a 2025+ release
+accelerate>=0.30
+timm>=0.9.16            # provides the ResNet backbones DETR / Deformable DETR load
+
+albumentations>=1.4     # training augmentation (a NumPy fallback exists if absent)
+torchmetrics>=1.4       # COCO mAP implementation
+pycocotools>=2.0.7      # torchmetrics' detection backend
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+tabulate>=0.9           # pandas .to_markdown() in compare.py
+Pillow>=10.0
+PyYAML>=6.0
+tqdm>=4.65

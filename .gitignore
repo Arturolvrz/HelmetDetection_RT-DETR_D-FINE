@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets — not tracked (see CITATION.cff and docs/EXPERIMENT_PROTOCOL.md)
+helmet_dataset/
+helmet_dataset_*/
+*.zip
+
+# Model weights and checkpoints — not tracked (download from Hugging Face Hub)
+runs/*/best_model/
+runs/*/*/best_model/
+runs/*/checkpoints/
+runs/*/*/checkpoints/
+
+# Large prediction files
+*_predictions_coco.json
+predictions_manifest.json
+
+# IDE and OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Misc working files
+*.log.bak
+reports/
+backup_*/
+"Claude outputs"/

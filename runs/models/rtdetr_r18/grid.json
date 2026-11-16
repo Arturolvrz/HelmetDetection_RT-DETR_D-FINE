@@ -1,0 +1,79 @@
+{
+  "model": "rtdetr_r18",
+  "label": "RT-DETR R18 (20M)",
+  "checkpoint": "PekingU/rtdetr_r18vd_coco_o365",
+  "seed": 0,
+  "metric": "map_macro",
+  "grid": [
+    1e-05,
+    2e-05,
+    5e-05
+  ],
+  "extension": 0.0001,
+  "rule": "highest validation score at the selected epoch; one extra point beyond an edge if the best of the base grid is at that edge",
+  "points": [
+    {
+      "lr": 1e-05,
+      "run": "runs/models/rtdetr_r18/lpft_lr1e-05_s0",
+      "value": 0.5466738641262054,
+      "metric": "map_macro",
+      "best_epoch": 8,
+      "epochs_run": 11,
+      "map": 0.6048382520675659,
+      "map_50": 0.9290042519569397,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.6119712591171265,
+        "helmet_dataset_industrial": 0.4813764691352844
+      },
+      "train_minutes": 41.01073684333436
+    },
+    {
+      "lr": 2e-05,
+      "run": "runs/models/rtdetr_r18/lpft_lr2e-05_s0",
+      "value": 0.5410068184137344,
+      "metric": "map_macro",
+      "best_epoch": 4,
+      "epochs_run": 7,
+      "map": 0.607631266117096,
+      "map_50": 0.9307159781455994,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.6157193183898926,
+        "helmet_dataset_industrial": 0.4662943184375763
+      },
+      "train_minutes": 26.483611869998278
+    },
+    {
+      "lr": 5e-05,
+      "run": "runs/models/rtdetr_r18/lpft_lr5e-05_s0",
+      "value": 0.5469800680875778,
+      "metric": "map_macro",
+      "best_epoch": 4,
+      "epochs_run": 7,
+      "map": 0.5967186093330383,
+      "map_50": 0.9129605889320374,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.6039748787879944,
+        "helmet_dataset_industrial": 0.48998525738716125
+      },
+      "train_minutes": 26.509136359998955
+    },
+    {
+      "lr": 0.0001,
+      "run": "runs/models/rtdetr_r18/lpft_lr1e-04_s0",
+      "value": 0.5531354546546936,
+      "metric": "map_macro",
+      "best_epoch": 4,
+      "epochs_run": 7,
+      "map": 0.5951740145683289,
+      "map_50": 0.9040508270263672,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.6022485494613647,
+        "helmet_dataset_industrial": 0.5040223598480225
+      },
+      "train_minutes": 26.677555346667457
+    }
+  ],
+  "selected_lr": 0.0001,
+  "selected_run": "runs/models/rtdetr_r18/lpft_lr1e-04_s0",
+  "decided": "2026-10-13T13:40:31"
+}

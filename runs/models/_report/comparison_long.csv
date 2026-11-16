@@ -1,0 +1,244 @@
+experiment,seed,group,metric,value
+rtdetr_r18/lpft_lr1e-04,0,ALL,AP,0.611468279501246
+rtdetr_r18/lpft_lr1e-04,1,ALL,AP,0.5468233070497444
+rtdetr_r18/lpft_lr1e-04,2,ALL,AP,0.618962022280505
+rtdetr_r18/lpft_lr1e-04,0,ALL,AP50,0.9201928921186411
+rtdetr_r18/lpft_lr1e-04,1,ALL,AP50,0.8438511465479537
+rtdetr_r18/lpft_lr1e-04,2,ALL,AP50,0.9249312203624588
+rtdetr_r18/lpft_lr1e-04,0,ALL,AP75,0.7234179756325323
+rtdetr_r18/lpft_lr1e-04,1,ALL,AP75,0.635895688265667
+rtdetr_r18/lpft_lr1e-04,2,ALL,AP75,0.7394051664835726
+rtdetr_r18/lpft_lr1e-04,0,ALL,head recall,0.9044585987261147
+rtdetr_r18/lpft_lr1e-04,1,ALL,head recall,0.8738853503184714
+rtdetr_r18/lpft_lr1e-04,2,ALL,head recall,0.8942675159235669
+rtdetr_r18/lpft_lr1e-04,0,ALL,head precision,0.847255369928401
+rtdetr_r18/lpft_lr1e-04,1,ALL,head precision,0.7376344086021506
+rtdetr_r18/lpft_lr1e-04,2,ALL,head precision,0.9093264248704663
+rtdetr_r18/lpft_lr1e-04,0,ALL,head F1,0.8749229821318546
+rtdetr_r18/lpft_lr1e-04,1,ALL,head F1,0.8000000000000002
+rtdetr_r18/lpft_lr1e-04,2,ALL,head F1,0.9017341040462428
+rtdetr_r18/lpft_lr1e-04,0,ALL,helmet recall,0.9323573952549218
+rtdetr_r18/lpft_lr1e-04,1,ALL,helmet recall,0.8864209994952045
+rtdetr_r18/lpft_lr1e-04,2,ALL,helmet recall,0.9172135285209491
+rtdetr_r18/lpft_lr1e-04,0,ALL,helmet precision,0.8816229116945108
+rtdetr_r18/lpft_lr1e-04,1,ALL,helmet precision,0.7742504409171076
+rtdetr_r18/lpft_lr1e-04,2,ALL,helmet precision,0.8611374407582938
+rtdetr_r18/lpft_lr1e-04,0,ALL,helmet F1,0.9062806673209028
+rtdetr_r18/lpft_lr1e-04,1,ALL,helmet F1,0.8265474229230406
+rtdetr_r18/lpft_lr1e-04,2,ALL,helmet F1,0.88829137130286
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,AP,0.6196812236996482
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,AP,0.5564464249423255
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,AP,0.6280581298741342
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,AP50,0.9223814418286791
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,AP50,0.8516636346282767
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,AP50,0.9273549254532678
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,AP75,0.7369654127486787
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,AP75,0.6491237106987824
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,AP75,0.754479530993376
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,head recall,0.8760330578512396
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,head recall,0.8608815426997245
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,head recall,0.9159779614325069
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,head precision,0.8760330578512396
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,head precision,0.8148631029986962
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,head precision,0.9159779614325069
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,head F1,0.8760330578512396
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,head F1,0.8372404554588078
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,head F1,0.9159779614325069
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,helmet recall,0.8861618798955614
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,helmet recall,0.8825065274151436
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,helmet recall,0.9148825065274151
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,helmet precision,0.907972177635099
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,helmet precision,0.7773689052437902
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,helmet precision,0.8579823702252694
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_chinese,helmet F1,0.8969344608879493
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_chinese,helmet F1,0.8266079726094399
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_chinese,helmet F1,0.8855193328278999
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,AP,0.4888763718884729
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,AP,0.42960998384421745
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,AP,0.4697431501486391
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,AP50,0.945901349009971
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,AP50,0.8531654439988001
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,AP50,0.9634248253856526
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,AP75,0.49379425278486033
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,AP75,0.43968522997299925
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,AP75,0.4527598429801281
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,head recall,0.864406779661017
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,head recall,0.9491525423728814
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,head recall,0.9491525423728814
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,head precision,0.9107142857142857
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,head precision,0.717948717948718
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,head precision,0.9491525423728814
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,head F1,0.8869565217391304
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,head F1,0.8175182481751825
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,head F1,0.9491525423728814
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,helmet recall,0.9848484848484849
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,helmet recall,1.0
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,helmet recall,0.9242424242424242
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,helmet precision,0.9420289855072463
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,helmet precision,0.8571428571428571
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,helmet precision,1.0
+rtdetr_r18/lpft_lr1e-04,0,helmet_dataset_industrial,helmet F1,0.962962962962963
+rtdetr_r18/lpft_lr1e-04,1,helmet_dataset_industrial,helmet F1,0.923076923076923
+rtdetr_r18/lpft_lr1e-04,2,helmet_dataset_industrial,helmet F1,0.9606299212598425
+rtdetr_r50/lpft_lr1e-04,0,ALL,AP,0.6317945394958879
+rtdetr_r50/lpft_lr1e-04,1,ALL,AP,0.6127548205588563
+rtdetr_r50/lpft_lr1e-04,2,ALL,AP,0.6044142250468093
+rtdetr_r50/lpft_lr1e-04,0,ALL,AP50,0.9590509121761314
+rtdetr_r50/lpft_lr1e-04,1,ALL,AP50,0.9376871756072218
+rtdetr_r50/lpft_lr1e-04,2,ALL,AP50,0.9471275451096126
+rtdetr_r50/lpft_lr1e-04,0,ALL,AP75,0.7465893222566615
+rtdetr_r50/lpft_lr1e-04,1,ALL,AP75,0.7164308951752887
+rtdetr_r50/lpft_lr1e-04,2,ALL,AP75,0.7053008287369151
+rtdetr_r50/lpft_lr1e-04,0,ALL,head recall,0.9579617834394905
+rtdetr_r50/lpft_lr1e-04,1,ALL,head recall,0.9273885350318471
+rtdetr_r50/lpft_lr1e-04,2,ALL,head recall,0.9235668789808917
+rtdetr_r50/lpft_lr1e-04,0,ALL,head precision,0.9159561510353228
+rtdetr_r50/lpft_lr1e-04,1,ALL,head precision,0.9134253450439147
+rtdetr_r50/lpft_lr1e-04,2,ALL,head precision,0.9154040404040404
+rtdetr_r50/lpft_lr1e-04,0,ALL,head F1,0.9364881693648818
+rtdetr_r50/lpft_lr1e-04,1,ALL,head F1,0.920353982300885
+rtdetr_r50/lpft_lr1e-04,2,ALL,head F1,0.9194673430564363
+rtdetr_r50/lpft_lr1e-04,0,ALL,helmet recall,0.961635537607269
+rtdetr_r50/lpft_lr1e-04,1,ALL,helmet recall,0.9586067642604745
+rtdetr_r50/lpft_lr1e-04,2,ALL,helmet recall,0.956082786471479
+rtdetr_r50/lpft_lr1e-04,0,ALL,helmet precision,0.9393491124260355
+rtdetr_r50/lpft_lr1e-04,1,ALL,helmet precision,0.8953323903818954
+rtdetr_r50/lpft_lr1e-04,2,ALL,helmet precision,0.9266144814090019
+rtdetr_r50/lpft_lr1e-04,0,ALL,helmet F1,0.9503616862060364
+rtdetr_r50/lpft_lr1e-04,1,ALL,helmet F1,0.9258898098488542
+rtdetr_r50/lpft_lr1e-04,2,ALL,helmet F1,0.9411180124223603
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,AP,0.6440297663957182
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,AP,0.6222210161342578
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,AP,0.6142791051910748
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,AP50,0.9613416651206024
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,AP50,0.9400614797363782
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,AP50,0.9484438349881252
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,AP75,0.7715797573120301
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,AP75,0.7341601000968174
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,AP75,0.7238654319908898
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,head recall,0.9586776859504132
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,head recall,0.931129476584022
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,head recall,0.9242424242424242
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,head precision,0.9145860709592641
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,head precision,0.9122807017543859
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,head precision,0.9191780821917809
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,head F1,0.9361129791526563
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,head F1,0.9216087252897067
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,head F1,0.9217032967032966
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,helmet recall,0.960313315926893
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,helmet recall,0.9592689295039164
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,helmet recall,0.9545691906005221
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,helmet precision,0.9377868434472209
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,helmet precision,0.8943524829600779
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,helmet precision,0.9251012145748988
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_chinese,helmet F1,0.9489164086687306
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_chinese,helmet F1,0.9256739732930208
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_chinese,helmet F1,0.9396042148547932
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,AP,0.4529345833020823
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,AP,0.4534627018129389
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,AP,0.461985607542716
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,AP50,0.9456334705061701
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,AP50,0.9218409478467111
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,AP50,0.951756238140169
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,AP75,0.4103685010684871
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,AP75,0.40832051451023765
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,AP75,0.41514552246497594
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,head recall,0.9152542372881356
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,head recall,0.9491525423728814
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,head recall,0.9491525423728814
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,head precision,0.9473684210526315
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,head precision,0.9032258064516129
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,head precision,0.9491525423728814
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,head F1,0.9310344827586206
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,head F1,0.9256198347107438
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,head F1,0.9491525423728814
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,helmet recall,1.0
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,helmet recall,0.9848484848484849
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,helmet recall,1.0
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,helmet precision,0.9850746268656716
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,helmet precision,0.9285714285714286
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,helmet precision,0.9850746268656716
+rtdetr_r50/lpft_lr1e-04,0,helmet_dataset_industrial,helmet F1,0.9924812030075187
+rtdetr_r50/lpft_lr1e-04,1,helmet_dataset_industrial,helmet F1,0.9558823529411765
+rtdetr_r50/lpft_lr1e-04,2,helmet_dataset_industrial,helmet F1,0.9924812030075187
+dfine_m/lpft_lr2e-05,0,ALL,AP,0.403515545297652
+dfine_m/lpft_lr2e-05,1,ALL,AP,0.3035448367115827
+dfine_m/lpft_lr2e-05,2,ALL,AP,0.2687605837964998
+dfine_m/lpft_lr2e-05,0,ALL,AP50,0.6371263427215641
+dfine_m/lpft_lr2e-05,1,ALL,AP50,0.5033623198888907
+dfine_m/lpft_lr2e-05,2,ALL,AP50,0.520449958692947
+dfine_m/lpft_lr2e-05,0,ALL,AP75,0.4630203384700402
+dfine_m/lpft_lr2e-05,1,ALL,AP75,0.3404614158332111
+dfine_m/lpft_lr2e-05,2,ALL,AP75,0.26252943289228553
+dfine_m/lpft_lr2e-05,0,ALL,head recall,0.8229299363057325
+dfine_m/lpft_lr2e-05,1,ALL,head recall,0.6229299363057325
+dfine_m/lpft_lr2e-05,2,ALL,head recall,0.24076433121019108
+dfine_m/lpft_lr2e-05,0,ALL,head precision,0.5493197278911565
+dfine_m/lpft_lr2e-05,1,ALL,head precision,0.4338952972493345
+dfine_m/lpft_lr2e-05,2,ALL,head precision,0.39375
+dfine_m/lpft_lr2e-05,0,ALL,head F1,0.658847526772055
+dfine_m/lpft_lr2e-05,1,ALL,head F1,0.5115062761506276
+dfine_m/lpft_lr2e-05,2,ALL,head F1,0.29881422924901185
+dfine_m/lpft_lr2e-05,0,ALL,helmet recall,0.8909641595153963
+dfine_m/lpft_lr2e-05,1,ALL,helmet recall,0.662796567390207
+dfine_m/lpft_lr2e-05,2,ALL,helmet recall,0.8859162039374053
+dfine_m/lpft_lr2e-05,0,ALL,helmet precision,0.6556463595839525
+dfine_m/lpft_lr2e-05,1,ALL,helmet precision,0.4711158952278436
+dfine_m/lpft_lr2e-05,2,ALL,helmet precision,0.8453757225433526
+dfine_m/lpft_lr2e-05,0,ALL,helmet F1,0.7554033811256153
+dfine_m/lpft_lr2e-05,1,ALL,helmet F1,0.550755033557047
+dfine_m/lpft_lr2e-05,2,ALL,helmet F1,0.865171308848903
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,AP,0.40414186112336437
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,AP,0.3061393629179331
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,AP,0.2669632894055364
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,AP50,0.6293253429792347
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,AP50,0.5047366603959496
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,AP50,0.512239522302891
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,AP75,0.4676943542366656
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,AP75,0.34506167200179216
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,AP75,0.26301553920013504
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,head recall,0.837465564738292
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,head recall,0.59366391184573
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,head recall,0.22451790633608815
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,head precision,0.537577365163572
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,head precision,0.44616977225672877
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,head precision,0.3614190687361419
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,head F1,0.6548196015078083
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,head F1,0.5094562647754137
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,head F1,0.2769753610875106
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,helmet recall,0.8281984334203656
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,helmet recall,0.6710182767624021
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,helmet recall,0.8887728459530027
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,helmet precision,0.6754684838160137
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,helmet precision,0.46897810218978103
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,helmet precision,0.8434093161546086
+dfine_m/lpft_lr2e-05,0,helmet_dataset_chinese,helmet F1,0.7440769411212762
+dfine_m/lpft_lr2e-05,1,helmet_dataset_chinese,helmet F1,0.552094522019334
+dfine_m/lpft_lr2e-05,2,helmet_dataset_chinese,helmet F1,0.8654970760233919
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,AP,0.4469660126754298
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,AP,0.33144526340210123
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,AP,0.3455927751265151
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,AP50,0.8952933389410846
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,AP50,0.6414357540127082
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,AP50,0.7893693752758584
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,AP75,0.42837832913604557
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,AP75,0.3341186259925871
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,AP75,0.2542226085751071
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,head recall,0.8813559322033898
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,head recall,0.6949152542372882
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,head recall,0.6101694915254238
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,head precision,0.8
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,head precision,0.5774647887323944
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,head precision,0.782608695652174
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,head F1,0.8387096774193548
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,head F1,0.6307692307692307
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,head F1,0.6857142857142858
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,helmet recall,1.0
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,helmet recall,0.7575757575757576
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,helmet recall,0.7878787878787878
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,helmet precision,0.88
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,helmet precision,0.5555555555555556
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,helmet precision,0.9122807017543859
+dfine_m/lpft_lr2e-05,0,helmet_dataset_industrial,helmet F1,0.9361702127659575
+dfine_m/lpft_lr2e-05,1,helmet_dataset_industrial,helmet F1,0.6410256410256411
+dfine_m/lpft_lr2e-05,2,helmet_dataset_industrial,helmet F1,0.8455284552845528

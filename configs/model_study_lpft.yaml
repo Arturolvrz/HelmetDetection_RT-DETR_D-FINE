@@ -1,0 +1,26 @@
+# Model study, stage 2 of LP-FT: fine-tune the transformer (backbone frozen),
+# starting from the same model's stage-1 checkpoint of the same seed.
+#
+# Differences from the recipe study's LP-FT (paper_lpft.yaml):
+#   train.lr      the grid-search variable: 1e-5 / 2e-5 / 5e-5 (see the plan);
+#                 2e-5 here is only the default when a run is started by hand
+#   epochs        up to 12 (was 6) with patience 3: the R18 run of seed 0 was still
+#                 creeping up at epoch 6, and a bigger model or a lower learning rate
+#                 may need longer. Early stopping on validation picks the length,
+#                 so epochs need not be a grid dimension.
+#
+# Everything else is inherited unchanged: frozen CNN backbone, 640x640, cosine
+# schedule, selection on map_macro, thresholds on validation (max F1), bootstrap.
+#
+# model.name (the stage-1 best_model), train.lr and the run folder are set by
+#   python scripts/run_model_study.py --plan configs/experiments/models.yaml
+
+inherit: paper_lpft.yaml
+
+run_name: model_study_lpft
+output_dir: runs/models
+
+train:
+  lr: 2.0e-5
+  epochs: 12
+  early_stopping_patience: 3

@@ -1,0 +1,25 @@
+# Paper, arm 2 of 3 -- LP: train the detection heads only ("linear probing").
+#
+# The one change from paper_ft.yaml: freeze everything except the detection
+# heads (class + box heads of every decoder layer, the encoder's proposal heads,
+# the query-position and denoising embeddings -- a small fraction of FT's
+# trainable parameters; the exact count is logged when the run starts).
+#
+# WHY THIS ARM EXISTS
+# Every exploratory run peaked after one or two epochs and then declined while
+# the training loss kept falling: fine-tuning the transformer was wearing away
+# what it had learned in pretraining (Objects365, which already includes a helmet
+# class). LP asks how much of the result the pretrained transformer delivers on
+# its own. If LP matches FT, the cheaper recipe is the better one.
+#
+# The learning rate is 5x FT's: only the small heads move, and they start from a
+# fresh random classifier. It was set a priori, not tuned; to tune it, run
+# scripts/sweep.py over train.lr on validation with the same protocol.
+
+inherit: paper_ft.yaml
+
+run_name: paper_lp
+
+train:
+  freeze: heads_only
+  lr: 5.0e-4

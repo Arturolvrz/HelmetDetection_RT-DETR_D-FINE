@@ -1,0 +1,28 @@
+# Paper, arm 3 of 3 -- LP-FT: heads first, then a gentle fine-tune.
+#
+# Stage 2 of Kumar et al., "Fine-Tuning can Distort Pretrained Features and
+# Underperform Out-of-Distribution" (ICLR 2022). Starting from the LP
+# checkpoint, the fresh heads no longer send large, random gradients into the
+# pretrained transformer, so it can adapt without being pulled away from what
+# it already knows. That is the failure the exploratory runs showed.
+#
+# Differences from paper_ft.yaml:
+#   model.name   the LP run's best_model of the SAME seed (set per seed by
+#                scripts/run_experiments.py; the path below is for seed 0)
+#   lr           2e-5, a fifth of FT's: the heads are already fitted
+#   epochs       6 with patience 3; the LP stage already trained for up to 12
+#
+# Its training time in the comparison table is the sum of both stages.
+
+inherit: paper_ft.yaml
+
+run_name: paper_lpft
+
+model:
+  name: runs/paper/lp_s0/best_model
+
+train:
+  freeze: backbone
+  epochs: 6
+  lr: 2.0e-5
+  early_stopping_patience: 3

@@ -1,0 +1,27 @@
+# Paper, arm 4 -- FT at a low learning rate (control for LP-FT).
+#
+# The one change from paper_ft.yaml: lr 2e-5 instead of 1e-4.
+#
+# WHY THIS ARM EXISTS
+# LP-FT differs from FT in two ways at once: the LP warm-up stage AND a 5x lower
+# learning rate (2e-5). This arm keeps FT exactly as it was and only lowers the
+# learning rate to LP-FT's, so the comparison shows which of the two makes LP-FT
+# stable. Everything else (data, frozen backbone, 12 epochs, patience 4,
+# selection on map_macro, thresholds, bootstrap, seeds) is inherited unchanged.
+#
+# DECISION RULE (fixed before seeing the results)
+# This recipe replaces LP-FT as the base for the model comparison only if all of:
+#   1. healthy curve: best epoch is not epoch 1; validation rises and levels off
+#   2. stable over seeds: industrial AP sd close to LP-FT's, not like FT 1e-4's
+#   3. not worse: paired interval vs LP-FT includes zero or favours this recipe
+# On a tie it wins (simpler, about half the training time). Otherwise keep LP-FT.
+# If it is still improving at epoch 12, it is stable but slow, not a failure.
+#
+#   python scripts/run_experiments.py --plan configs/experiments/paper.yaml --only ft_lr2e5
+
+inherit: paper_ft.yaml
+
+run_name: paper_ft_lr2e5
+
+train:
+  lr: 2.0e-5

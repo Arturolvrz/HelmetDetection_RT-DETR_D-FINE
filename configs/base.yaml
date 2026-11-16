@@ -1,0 +1,82 @@
+# Shared defaults. Model-specific configs inherit from this file and override
+# only what differs, so the three runs stay comparable by construction.
+
+seed: 42
+output_dir: runs
+
+data:
+  root: helmet_dataset
+  train_split: train
+  val_split: valid
+  test_split: test
+  ann_file: _annotations.coco.json
+  # The Roboflow export carries a placeholder supercategory with zero boxes.
+  drop_categories: ["Workers"]
+  drop_empty_categories: true
+  # Set to an integer to train on a subset (useful for a quick CPU sanity run).
+  max_train_samples: null
+  max_eval_samples: null
+  max_test_samples: null
+  skip_empty_train_images: false
+
+model:
+  name: facebook/detr-resnet-50
+  # Either {shortest_edge, longest_edge} or {height, width}, depending on the
+  # processor the checkpoint ships with.
+  image_size:
+    shortest_edge: 800
+    longest_edge: 1333
+  extra_config: {}
+  processor_kwargs: {}
+
+augment:
+  enabled: true
+  backend: albumentations   # "albumentations" or "numpy"
+  hflip: 0.5
+  brightness_contrast: 0.3
+  hue_saturation: 0.2
+  # Heads and helmets are small; cropping discards too many positives, so it is off.
+  safe_crop: 0.0
+  crop_size: 480
+  min_visibility: 0.2
+  min_area: 4.0
+
+train:
+  epochs: 20
+  train_batch_size: 4
+  eval_batch_size: 4
+  grad_accum: 2           # effective batch size = train_batch_size * grad_accum
+  lr: 1.0e-4
+  backbone_lr: 1.0e-5     # DETR-family models want a 10x lower LR on the CNN backbone
+  weight_decay: 1.0e-4
+  warmup_ratio: 0.05
+  warmup_steps: null      # set this to override warmup_ratio
+  lr_scheduler: cosine
+  max_grad_norm: 0.1      # DETR is trained with aggressive gradient clipping
+  max_steps: null
+
+  # How much of the network is fine-tuned.
+  #   none             full fine-tuning: every weight updates (best mAP, slowest)
+  #   backbone         freeze the pretrained CNN, train the transformer + heads
+  #                    (~57% of DETR-R50's weights frozen; the usual cheap fine-tune)
+  #   backbone_encoder also freeze the encoder -- faster, noticeably lower mAP
+  #   heads_only       only the detection heads learn -- fastest, weakest
+  freeze: none
+  freeze_patterns: []     # extra regexes on parameter names to freeze
+  trainable_patterns: []  # if non-empty, ONLY these are trainable (allow-list)
+  num_workers: auto
+  logging_steps: 50
+  eval_every: 1
+  early_stopping_patience: 5
+  gradient_checkpointing: false
+  disable_tqdm: false
+
+eval:
+  metric_key: map         # which validation metric selects the best checkpoint
+  threshold: 0.001        # low threshold so mAP integrates the full PR curve
+  viz_threshold: 0.5      # confidence cut used only for drawing boxes
+  max_eval_batches: null
+
+runtime:
+  device: auto            # auto | cuda | mps | cpu
+  precision: auto         # auto | fp32 | fp16 | bf16  (mixed precision only on CUDA)

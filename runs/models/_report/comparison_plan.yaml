@@ -1,0 +1,21 @@
+# Written by run_model_study.py: the selected configuration of every model.
+name: models
+output_dir: runs/models
+seeds:
+- 0
+- 1
+- 2
+experiments:
+- name: rtdetr_r18/lpft_lr1e-04
+  label: RT-DETR R18 (20M)
+- name: rtdetr_r50/lpft_lr1e-04
+  label: RT-DETR R50 (42M)
+- name: dfine_m/lpft_lr2e-05
+  label: D-FINE-M (19M)
+compare:
+- - rtdetr_r50/lpft_lr1e-04
+  - rtdetr_r18/lpft_lr1e-04
+- - dfine_m/lpft_lr2e-05
+  - rtdetr_r18/lpft_lr1e-04
+- - dfine_m/lpft_lr2e-05
+  - rtdetr_r50/lpft_lr1e-04

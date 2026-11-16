@@ -1,0 +1,38 @@
+# Paper, arm 1 of 3 -- FT: fine-tune the transformer, backbone frozen.
+#
+# This is the recipe of the exploratory probe runs (rtdetr_probe2), fixed as the
+# baseline: RT-DETR-R18 pretrained on COCO + Objects365, 640x640, CNN backbone
+# frozen, encoder + decoder + heads trained at lr 1e-4 with a cosine schedule.
+#
+# What the three arms share, and must keep sharing for the comparison to hold:
+#   data       helmet_dataset/ merged with --temporal-split (no frame leakage)
+#   selection  best epoch by map_macro on validation: the unweighted mean of the
+#              per-source mAPs, so the 153-frame nave validation split counts as
+#              much as the 1,413-image Chinese one
+#   stopping   early stopping on the same metric, patience 4
+#   reporting  per-class thresholds chosen on validation (max F1), applied to
+#              test; 95% bootstrap intervals, 1,000 resamples, blocks of 10
+#              consecutive frames for the video source
+#   seeds      set by scripts/run_experiments.py (0, 1, 2)
+#
+#   python scripts/run_experiments.py --plan configs/experiments/paper.yaml
+#   (or one run:  python train.py --config configs/paper_ft.yaml --set seed=0)
+
+inherit: fast_finetune.yaml
+
+run_name: paper_ft
+output_dir: runs/paper
+
+train:
+  freeze: backbone
+  epochs: 12
+  lr: 1.0e-4
+  early_stopping_patience: 4
+  eval_every: 1
+
+eval:
+  metric_key: map_macro
+  threshold_rule: f1        # or "recall:0.95" for a safety-first operating point
+  bootstrap: 1000
+  bootstrap_block: 10
+  bootstrap_seed: 0

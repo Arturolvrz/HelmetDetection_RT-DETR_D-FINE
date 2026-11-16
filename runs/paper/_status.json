@@ -1,0 +1,74 @@
+{
+  "ft_s0": {
+    "ok": true,
+    "minutes": 22.1,
+    "finished": "2026-09-29T12:49:48",
+    "evaluated": true
+  },
+  "lp_s0": {
+    "ok": true,
+    "minutes": 20.6,
+    "finished": "2026-09-29T13:10:26",
+    "evaluated": true
+  },
+  "lpft_s0": {
+    "ok": true,
+    "minutes": 25.7,
+    "finished": "2026-09-29T13:36:09",
+    "evaluated": true
+  },
+  "ft_s1": {
+    "ok": true,
+    "minutes": 27.3,
+    "finished": "2026-09-29T14:03:25",
+    "evaluated": true
+  },
+  "lp_s1": {
+    "ok": true,
+    "minutes": 23.5,
+    "finished": "2026-09-29T14:26:57",
+    "evaluated": true
+  },
+  "lpft_s1": {
+    "ok": true,
+    "minutes": 30.6,
+    "finished": "2026-09-29T14:57:35",
+    "evaluated": true
+  },
+  "ft_s2": {
+    "ok": true,
+    "minutes": 26.3,
+    "finished": "2026-09-29T15:23:54",
+    "evaluated": true
+  },
+  "lp_s2": {
+    "ok": true,
+    "minutes": 26.5,
+    "finished": "2026-09-29T15:50:23",
+    "evaluated": true
+  },
+  "lpft_s2": {
+    "ok": true,
+    "minutes": 30.9,
+    "finished": "2026-09-29T16:21:18",
+    "evaluated": true
+  },
+  "ft_lr2e5_s0": {
+    "ok": true,
+    "minutes": 36.3,
+    "finished": "2026-09-29T17:52:52",
+    "evaluated": true
+  },
+  "ft_lr2e5_s1": {
+    "ok": true,
+    "minutes": 52.2,
+    "finished": "2026-09-29T18:45:02",
+    "evaluated": true
+  },
+  "ft_lr2e5_s2": {
+    "ok": true,
+    "minutes": 31.4,
+    "finished": "2026-09-29T19:16:27",
+    "evaluated": true
+  }
+}

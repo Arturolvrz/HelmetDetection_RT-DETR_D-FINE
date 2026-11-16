@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it using the metadata from this file
+  and cite the original Hard Hat Workers dataset (see references below).
+type: dataset
+title: >-
+  Helmet Detection Dataset for Industrial Warehouses: Hard Hat Workers Extended
+  with Proprietary Warehouse Video Frames (COCO Format)
+authors:
+  - family-names: Álvarez Sánchez
+    given-names: Arturo
+    affiliation: Universidad de Salamanca, Esalab
+    email: arturoas@usal.es
+  - family-names: García González
+    given-names: Sergio
+    affiliation: Universidad de Salamanca, Esalab
+  - family-names: Cruz García
+    given-names: David
+    affiliation: Universidad de Salamanca, Esalab
+  - family-names: Villarrubia González
+    given-names: Gabriel
+    affiliation: Universidad de Salamanca, Esalab
+repository-code: 'https://github.com/[repository-url-to-be-added]'
+license: CC-BY-4.0
+version: '1.0'
+date-released: '2026-11-15'
+keywords:
+  - helmet detection
+  - hard hat detection
+  - personal protective equipment
+  - object detection
+  - COCO dataset
+  - transformer detector
+  - industrial safety
+  - warehouse safety
+  - computer vision
+  - deep learning
+abstract: >-
+  Extension of the Hard Hat Workers dataset (Northeastern University, China)
+  with 795 proprietary video frames from an operational logistics warehouse.
+  7,830 images, 27,521 bounding-box annotations, two classes (head / helmet),
+  COCO JSON format, three splits (train 5486 / valid 1566 / test 778).
+  Warehouse frames use a temporal split (gap=10) to ensure temporal independence.
+references:
+  - type: article
+    title: >-
+      Hardhat-Wearing Detection Based on a Lightweight Convolutional Neural
+      Network with Multi-Scale Features and a Top-Down Module
+    authors:
+      - name: Northeastern University – China
+    journal: Sensors
+    volume: 20
+    issue: 7
+    pages: '1868'
+    year: 2020
+    doi: 10.3390/s20071868
+    url: 'https://doi.org/10.3390/s20071868'
+    notes: >-
+      Original publication introducing the Hard Hat Workers dataset.
+      Dataset distributed via Roboflow Universe at
+      https://public.roboflow.com/object-detection/hard-hat-workers
+      (Version 5, raw_HeadHelmetClasses export, public domain / CC0)

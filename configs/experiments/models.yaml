@@ -1,0 +1,74 @@
+# Model study for the paper: three detectors of the RT-DETR line, one recipe.
+#
+#   python scripts/check_models.py      --plan configs/experiments/models.yaml   # 5-min preflight
+#   python scripts/run_model_study.py   --plan configs/experiments/models.yaml   # everything
+#   python scripts/run_model_study.py   --plan configs/experiments/models.yaml --dry-run
+#
+# WHY THESE THREE (each pair changes one thing)
+#   RT-DETR R18 vs R50       same design, twice the size      -> does capacity help?
+#   RT-DETR R18 vs D-FINE-M  same size (~20M), newer design   -> does the design help?
+# D-FINE is built on RT-DETR, and RT-DETRv4 is built on D-FINE, so the three sit on
+# one line of development. All three are pretrained on Objects365 then COCO, so none
+# starts with an advantage the others lack (Objects365 has a helmet class).
+#
+# RECIPE  LP-FT, chosen in the recipe study (configs/experiments/paper.yaml):
+#   stage 1  heads only, lr 5e-4, up to 12 epochs, patience 4   (model_study_lp.yaml)
+#   stage 2  transformer + heads, backbone frozen, up to 12 epochs, patience 3,
+#            starting from stage 1 of the same seed            (model_study_lpft.yaml)
+#
+# GRID SEARCH  the same for every model, decided before any result:
+#   * one variable: the stage-2 learning rate, 1e-5 / 2e-5 / 5e-5 (log-spaced, 5x range
+#     around the value that worked for R18; 1e-4 made FT collapse)
+#   * on seed 0 only, selected on validation map_macro (the checkpoint-selection metric)
+#   * if the best value is at an edge of the grid, ONE extra point beyond that edge is
+#     run (5e-6 or 1e-4) and the selection redone -- so a model whose best rate lies
+#     outside the range is not cut off; at most one extra run per model
+#   * the test split is never looked at during the search: grid runs skip it, and only
+#     the selected configuration is scored on test
+#   * the selected configuration is then trained on seeds 1 and 2 (seed 0 is the grid
+#     run itself), giving 3 seeds per model for the final comparison
+#
+# COST  per model: 3 stage-1 runs + 3 to 4 grid runs + 2 final runs.
+
+name: models
+output_dir: runs/models
+seeds: [0, 1, 2]
+grid_seed: 0
+
+stage1:
+  config: configs/model_study_lp.yaml
+stage2:
+  config: configs/model_study_lpft.yaml
+  grid:
+    key: train.lr
+    values: [1.0e-5, 2.0e-5, 5.0e-5]
+    extend_low: 5.0e-6      # tried only if 1e-5 wins
+    extend_high: 1.0e-4     # tried only if 5e-5 wins
+
+models:
+  - name: rtdetr_r18
+    label: RT-DETR R18 (20M)
+    checkpoint: PekingU/rtdetr_r18vd_coco_o365
+    # Its stage-1 runs already exist from the recipe study, with the identical
+    # config; they are copied instead of retrained when the settings match exactly.
+    reuse_stage1_from: runs/paper/lp_s{seed}
+    set: []
+
+  - name: rtdetr_r50
+    label: RT-DETR R50 (42M)
+    checkpoint: PekingU/rtdetr_r50vd_coco_o365
+    # If check_models.py reports that batch 8 does not fit in GPU memory, use the
+    # same effective batch in two steps (and keep it for all of this model's runs):
+    #   set: [train.train_batch_size=4, train.grad_accum=2, train.eval_batch_size=4]
+    set: []
+
+  - name: dfine_m
+    label: D-FINE-M (19M)
+    checkpoint: ustc-community/dfine-medium-obj2coco
+    set: []
+
+# Paired comparisons for the report, as [candidate, reference].
+compare:
+  - [rtdetr_r50, rtdetr_r18]   # size
+  - [dfine_m, rtdetr_r18]      # design, same size
+  - [dfine_m, rtdetr_r50]

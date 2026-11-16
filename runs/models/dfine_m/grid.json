@@ -1,0 +1,64 @@
+{
+  "model": "dfine_m",
+  "label": "D-FINE-M (19M)",
+  "checkpoint": "ustc-community/dfine-medium-obj2coco",
+  "seed": 0,
+  "metric": "map_macro",
+  "grid": [
+    1e-05,
+    2e-05,
+    5e-05
+  ],
+  "extension": null,
+  "rule": "highest validation score at the selected epoch; one extra point beyond an edge if the best of the base grid is at that edge",
+  "points": [
+    {
+      "lr": 1e-05,
+      "run": "runs/models/dfine_m/lpft_lr1e-05_s0",
+      "value": 0.4042383134365082,
+      "metric": "map_macro",
+      "best_epoch": 7,
+      "epochs_run": 10,
+      "map": 0.37947073578834534,
+      "map_50": 0.6290664672851562,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.3823266327381134,
+        "helmet_dataset_industrial": 0.42614999413490295
+      },
+      "train_minutes": 62.67620078333421
+    },
+    {
+      "lr": 2e-05,
+      "run": "runs/models/dfine_m/lpft_lr2e-05_s0",
+      "value": 0.4237031489610672,
+      "metric": "map_macro",
+      "best_epoch": 7,
+      "epochs_run": 10,
+      "map": 0.40764063596725464,
+      "map_50": 0.6486800909042358,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.4094585180282593,
+        "helmet_dataset_industrial": 0.4379477798938751
+      },
+      "train_minutes": 61.02351518000166
+    },
+    {
+      "lr": 5e-05,
+      "run": "runs/models/dfine_m/lpft_lr5e-05_s0",
+      "value": 0.4193524867296219,
+      "metric": "map_macro",
+      "best_epoch": 3,
+      "epochs_run": 6,
+      "map": 0.4252164661884308,
+      "map_50": 0.6725988984107971,
+      "per_source_map": {
+        "helmet_dataset_chinese": 0.427884578704834,
+        "helmet_dataset_industrial": 0.4108203947544098
+      },
+      "train_minutes": 37.445662208336095
+    }
+  ],
+  "selected_lr": 2e-05,
+  "selected_run": "runs/models/dfine_m/lpft_lr2e-05_s0",
+  "decided": "2026-10-13T23:00:52"
+}

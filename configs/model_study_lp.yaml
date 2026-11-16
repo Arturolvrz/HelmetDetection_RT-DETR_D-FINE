@@ -1,0 +1,14 @@
+# Model study, stage 1 of LP-FT: train the detection heads only.
+#
+# Identical to the recipe study's LP arm (paper_lp.yaml) -- same learning rate,
+# epochs, patience and selection -- and the same for every model. It is NOT part
+# of the grid search: only stage 2 is tuned, so every model gets the same tuning
+# effort and the LP stage of a seed is shared by all of that seed's grid points.
+#
+# The checkpoint (model.name) and the run folder are set per model and per seed by
+#   python scripts/run_model_study.py --plan configs/experiments/models.yaml
+
+inherit: paper_lp.yaml
+
+run_name: model_study_lp
+output_dir: runs/models

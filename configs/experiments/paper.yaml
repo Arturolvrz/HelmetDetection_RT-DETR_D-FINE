@@ -1,0 +1,39 @@
+# Experiment plan for the paper: four training recipes x three seeds.
+#
+#   python scripts/run_experiments.py --plan configs/experiments/paper.yaml
+#   python scripts/run_experiments.py --plan configs/experiments/paper.yaml --dry-run
+#
+# Resumable: a run whose evaluation.json exists is skipped. Afterwards (or any
+# time) the comparison is rebuilt with
+#   python scripts/compare_experiments.py --plan configs/experiments/paper.yaml
+
+name: paper
+output_dir: runs/paper
+seeds: [0, 1, 2]
+
+experiments:
+  - name: ft
+    label: FT lr 1e-4 (transformer, backbone frozen)
+    config: configs/paper_ft.yaml
+
+  - name: lp
+    label: LP (heads only)
+    config: configs/paper_lp.yaml
+
+  - name: lpft
+    label: LP-FT (heads, then transformer)
+    config: configs/paper_lpft.yaml
+    init_from: lp          # stage 2 starts from lp_s<seed>/best_model
+
+  - name: ft_lr2e5         # control: FT with LP-FT's learning rate, no LP stage
+    label: FT lr 2e-5 (transformer, backbone frozen)
+    config: configs/paper_ft_lr2e5.yaml
+
+# Paired comparisons, as [candidate, reference]: the difference candidate minus
+# reference is bootstrapped on the same resampled test sets.
+compare:
+  - [lp, ft]
+  - [lpft, ft]
+  - [lpft, lp]
+  - [ft_lr2e5, lpft]
+  - [ft_lr2e5, ft]
