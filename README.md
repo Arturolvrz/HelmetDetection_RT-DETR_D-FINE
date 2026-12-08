@@ -12,7 +12,7 @@ The paper evaluates three transformer-based detectors — RT-DETR-R18, RT-DETR-R
 |---|---|---|---|---|
 | **RT-DETR-R50** | **0.948 ± 0.011** | 0.927 ± 0.021 | 0.797 ± 0.018 | 30.6 ms/img |
 | RT-DETR-R18 | 0.896 ± 0.045 | 0.859 ± 0.064 | 0.754 ± 0.049 | 14.2 ms/img |
-| D-FINE-M | 0.554 ± 0.073 | 0.524 ± 0.070 | 0.419 ± 0.055 | — |
+| D-FINE-M | 0.554 ± 0.073 | 0.524 ± 0.070 | 0.419 ± 0.055 | n/d |
 
 Metrics are macro averages (mean of `head` and `helmet` AP) with 95% bootstrap CIs over 3 training seeds. Evaluated on a held-out camera viewpoint not seen during training.
 
